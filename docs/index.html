@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Corporate Modernism - Professional web design and development services">
+    <title>Corporate Modernism | Professional Web Solutions</title>
+    
+    <!-- Helvetica font loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23333333' stroke-width='2'><rect x='3' y='3' width='18' height='18' rx='2'/><path d='M9 9h6v6H9z'/></svg>">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header" role="banner">
+        <nav class="nav container" role="navigation" aria-label="Main navigation">
+            <div class="nav__brand">
+                <a href="#" class="nav__logo" aria-label="Swiss Modernism Home">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="4" y="4" width="16" height="16" rx="0"/>
+                        <rect x="8" y="8" width="8" height="8" rx="0"/>
+                    </svg>
+                    <span>Swiss Modernism</span>
+                </a>
+            </div>
+            
+            <button class="nav__toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+            </button>
+            
+            <ul class="nav__menu" role="menubar">
+                <li class="nav__item" role="none">
+                    <a href="#home" class="nav__link" role="menuitem">Home</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#services" class="nav__link" role="menuitem">Services</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#about" class="nav__link" role="menuitem">About</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#contact" class="nav__link" role="menuitem">Contact</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero__content">
+                    <h1 id="hero-title" class="hero__title">
+                        Form Follows Function
+                    </h1>
+                    <p class="hero__subtitle text-large">
+                        Since 1957, Swiss design has defined clarity in communication. We apply the International Typographic Style to digital experiences—where every pixel serves a purpose, every grid line has meaning, and every typeface choice advances understanding.
+                    </p>
+                    <div class="hero__principles">
+                        <div class="principle">
+                            <span class="principle__number">01</span>
+                            <span class="principle__text">Mathematical Precision</span>
+                        </div>
+                        <div class="principle">
+                            <span class="principle__number">02</span>
+                            <span class="principle__text">Objective Communication</span>
+                        </div>
+                        <div class="principle">
+                            <span class="principle__number">03</span>
+                            <span class="principle__text">Systematic Thinking</span>
+                        </div>
+                    </div>
+                    <div class="hero__actions">
+                        <a href="#contact" class="btn btn--primary">Start Project</a>
+                        <a href="#services" class="btn btn--secondary">View Services</a>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <div class="hero__graphic">
+                        <svg viewBox="0 0 400 300" class="hero__svg">
+                            <!-- Swiss grid system visualization -->
+                            <rect x="32" y="32" width="336" height="236" rx="0" fill="none" stroke="#E0E0E0" stroke-width="1"/>
+                            <!-- Grid modules -->
+                            <rect x="48" y="48" width="96" height="64" rx="0" fill="#F6F6F6"/>
+                            <rect x="160" y="48" width="96" height="64" rx="0" fill="#F6F6F6"/>
+                            <rect x="272" y="48" width="80" height="64" rx="0" fill="#000000"/>
+                            <!-- Typography lines -->
+                            <rect x="48" y="128" width="304" height="16" rx="0" fill="#E0E0E0"/>
+                            <rect x="48" y="152" width="240" height="16" rx="0" fill="#E0E0E0"/>
+                            <rect x="48" y="176" width="192" height="16" rx="0" fill="#E0E0E0"/>
+                            <!-- Grid lines -->
+                            <line x1="144" y1="32" x2="144" y2="268" stroke="#E0E0E0" stroke-width="0.5" opacity="0.5"/>
+                            <line x1="256" y1="32" x2="256" y2="268" stroke="#E0E0E0" stroke-width="0.5" opacity="0.5"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services" aria-labelledby="services-title">
+            <div class="container">
+                <header class="section__header">
+                    <h2 id="services-title" class="section__title">Design Disciplines</h2>
+                    <p class="section__subtitle">
+                        Three fundamental approaches to systematic digital communication, each rooted in the principles established by Josef Müller-Brockmann, Armin Hofmann, and the Ulm School of Design.
+                    </p>
+                </header>
+                
+                <div class="grid grid--3-col">
+                    <article class="card">
+                        <div class="card__icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="4" width="20" height="16" rx="0"/>
+                                <path d="M6 8h12M6 12h8M6 16h4"/>
+                            </svg>
+                        </div>
+                        <h3 class="card__title">Information Architecture</h3>
+                        <p class="card__description">
+                            Systematic organization of content using grid-based methodologies pioneered at the Basel School of Design. Every element positioned according to mathematical relationships and optical balance.
+                        </p>
+                        <div class="card__methodology">
+                            <h4 class="methodology__title">Process</h4>
+                            <ul class="card__features">
+                                <li>Content audit and hierarchy mapping</li>
+                                <li>8px grid system implementation</li>
+                                <li>Modular component architecture</li>
+                                <li>Performance-first development</li>
+                            </ul>
+                        </div>
+                        <div class="card__tools">
+                            <span class="tool">Figma</span>
+                            <span class="tool">React</span>
+                            <span class="tool">TypeScript</span>
+                        </div>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="card__icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="3" y="3" width="18" height="18" rx="0"/>
+                                <path d="M9 9h6v6H9z"/>
+                            </svg>
+                        </div>
+                        <h3 class="card__title">Visual Communication</h3>
+                        <p class="card__description">
+                            Pure typographic hierarchy using Helvetica and its derivatives. Information design that transcends cultural boundaries through universal visual language and systematic color application.
+                        </p>
+                        <div class="card__methodology">
+                            <h4 class="methodology__title">Approach</h4>
+                            <ul class="card__features">
+                                <li>Helvetica Now optical sizing</li>
+                                <li>Asymmetrical grid compositions</li>
+                                <li>Monochromatic color systems</li>
+                                <li>Objective photographic treatment</li>
+                            </ul>
+                        </div>
+                        <div class="card__tools">
+                            <span class="tool">Adobe Creative Suite</span>
+                            <span class="tool">Sketch</span>
+                            <span class="tool">Principle</span>
+                        </div>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="card__icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 2v20M2 12h20"/>
+                            </svg>
+                        </div>
+                        <h3 class="card__title">Identity Systems</h3>
+                        <p class="card__description">
+                            Comprehensive brand architectures following Dieter Rams' ten principles. Long-lasting visual identities that remain relevant across decades through fundamental design truths rather than stylistic trends.
+                        </p>
+                        <div class="card__methodology">
+                            <h4 class="methodology__title">Philosophy</h4>
+                            <ul class="card__features">
+                                <li>"Less but better" aesthetic approach</li>
+                                <li>Functional symbol and logotype design</li>
+                                <li>Systematic color and typography rules</li>
+                                <li>Cross-platform consistency standards</li>
+                            </ul>
+                        </div>
+                        <div class="card__tools">
+                            <span class="tool">Illustrator</span>
+                            <span class="tool">InDesign</span>
+                            <span class="tool">Brand Guidelines</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="grid grid--2-col grid--gap-large">
+                    <div class="about__content">
+                        <header class="section__header section__header--left">
+                            <h2 id="about-title" class="section__title">International Typographic Style</h2>
+                            <p class="section__subtitle">
+                                "The good designer must be a good technician above all. He must know his tools and materials." — Josef Müller-Brockmann
+                            </p>
+                        </header>
+                        
+                        <div class="about__text">
+                            <p>
+                                Born in 1950s Switzerland, the International Typographic Style emerged from the Kunstgewerbeschule Basel under the guidance of Armin Hofmann and Emil Ruder. This movement rejected decorative typography in favor of mathematical precision, asymmetrical layouts, and sans-serif typefaces.
+                            </p>
+                            <p>
+                                Our practice continues this tradition through systematic grid methodologies, objective photography, and the strategic use of whitespace as an active design element. Every project begins with content analysis and ends with mathematical verification.
+                            </p>
+                            <p>
+                                We believe design should be invisible—serving communication rather than calling attention to itself. This philosophy, combined with Dieter Rams' principles of good design, creates digital experiences that remain relevant across technological shifts.
+                            </p>
+                        </div>
+                        
+                        <div class="about__methodology">
+                            <h3 class="methodology__section-title">Design Methodology</h3>
+                            <div class="methodology__grid">
+                                <div class="methodology__item">
+                                    <span class="methodology__number">01</span>
+                                    <h4 class="methodology__title">Research & Analysis</h4>
+                                    <p class="methodology__description">Content audit, user research, competitive analysis, and information architecture planning.</p>
+                                </div>
+                                <div class="methodology__item">
+                                    <span class="methodology__number">02</span>
+                                    <h4 class="methodology__title">Grid Construction</h4>
+                                    <p class="methodology__description">Mathematical grid development using 8px base units and golden ratio proportions.</p>
+                                </div>
+                                <div class="methodology__item">
+                                    <span class="methodology__number">03</span>
+                                    <h4 class="methodology__title">Typographic Hierarchy</h4>
+                                    <p class="methodology__description">Systematic type scale implementation with Helvetica family optical sizing.</p>
+                                </div>
+                                <div class="methodology__item">
+                                    <span class="methodology__number">04</span>
+                                    <h4 class="methodology__title">System Validation</h4>
+                                    <p class="methodology__description">Cross-platform testing, accessibility verification, and performance optimization.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="stats">
+                            <div class="stat">
+                                <div class="stat__number">1950</div>
+                                <div class="stat__label text-caption">Swiss Style Origins</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat__number">10</div>
+                                <div class="stat__label text-caption">Rams Principles</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat__number">8px</div>
+                                <div class="stat__label text-caption">Base Grid Unit</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat__number">1957</div>
+                                <div class="stat__label text-caption">Helvetica Release</div>
+                            </div>
+                        </div>
+                        
+                        <div class="about__influences">
+                            <h3 class="influences__title">Key Influences</h3>
+                            <div class="influences__list">
+                                <div class="influence">
+                                    <strong class="influence__name">Josef Müller-Brockmann</strong>
+                                    <span class="influence__contribution">Grid systems and mathematical layouts</span>
+                                </div>
+                                <div class="influence">
+                                    <strong class="influence__name">Armin Hofmann</strong>
+                                    <span class="influence__contribution">Typographic experimentation and teaching</span>
+                                </div>
+                                <div class="influence">
+                                    <strong class="influence__name">Emil Ruder</strong>
+                                    <span class="influence__contribution">Typography fundamentals and spacing</span>
+                                </div>
+                                <div class="influence">
+                                    <strong class="influence__name">Dieter Rams</strong>
+                                    <span class="influence__contribution">Functional design philosophy</span>
+                                </div>
+                                <div class="influence">
+                                    <strong class="influence__name">Max Miedinger</strong>
+                                    <span class="influence__contribution">Helvetica typeface design</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about__visual">
+                        <div class="about__graphic">
+                            <svg viewBox="0 0 400 400" class="about__svg">
+                                <!-- Swiss grid demonstration -->
+                                <rect x="32" y="32" width="336" height="336" rx="0" fill="none" stroke="#E0E0E0" stroke-width="1"/>
+                                <!-- 8px grid visualization -->
+                                <rect x="48" y="48" width="304" height="48" rx="0" fill="#000000"/>
+                                <rect x="48" y="112" width="144" height="16" rx="0" fill="#E0E0E0"/>
+                                <rect x="48" y="144" width="192" height="16" rx="0" fill="#E0E0E0"/>
+                                <rect x="48" y="176" width="128" height="16" rx="0" fill="#E0E0E0"/>
+                                <!-- Geometric elements -->
+                                <rect x="48" y="208" width="96" height="96" rx="0" fill="#F6F6F6"/>
+                                <rect x="160" y="208" width="96" height="96" rx="0" fill="#F6F6F6"/>
+                                <rect x="272" y="208" width="80" height="96" rx="0" fill="#000000"/>
+                                <!-- Grid lines -->
+                                <g opacity="0.3">
+                                    <line x1="144" y1="32" x2="144" y2="368" stroke="#E0E0E0" stroke-width="0.5"/>
+                                    <line x1="256" y1="32" x2="256" y2="368" stroke="#E0E0E0" stroke-width="0.5"/>
+                                    <line x1="32" y1="144" x2="368" y2="144" stroke="#E0E0E0" stroke-width="0.5"/>
+                                    <line x1="32" y1="256" x2="368" y2="256" stroke="#E0E0E0" stroke-width="0.5"/>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Case Studies Section -->
+        <section id="work" class="case-studies" aria-labelledby="work-title">
+            <div class="container">
+                <header class="section__header">
+                    <h2 id="work-title" class="section__title">Selected Projects</h2>
+                    <p class="section__subtitle">
+                        Applications of Swiss design principles across digital platforms, demonstrating systematic approaches to complex communication challenges.
+                    </p>
+                </header>
+                
+                <div class="cases">
+                    <article class="case">
+                        <div class="case__info">
+                            <div class="case__meta">
+                                <span class="case__year">2024</span>
+                                <span class="case__type">Digital Identity</span>
+                            </div>
+                            <h3 class="case__title">Systematic Banking Platform</h3>
+                            <p class="case__description">
+                                Complete digital transformation for a Swiss financial institution. Grid-based interface design using 8px system, Helvetica Neue typography hierarchy, and monochromatic color application for maximum clarity in complex financial data presentation.
+                            </p>
+                            <div class="case__details">
+                                <div class="case__challenge">
+                                    <h4 class="case__detail-title">Challenge</h4>
+                                    <p>Transform complex financial data into intuitive, accessible interfaces while maintaining regulatory compliance and institutional trust.</p>
+                                </div>
+                                <div class="case__solution">
+                                    <h4 class="case__detail-title">Solution</h4>
+                                    <p>Implemented systematic grid methodology with mathematical spacing relationships, creating scalable component library based on Swiss design principles.</p>
+                                </div>
+                                <div class="case__results">
+                                    <h4 class="case__detail-title">Results</h4>
+                                    <p>40% reduction in user task completion time, 95% accessibility compliance, and improved brand perception through consistent visual language.</p>
+                                </div>
+                            </div>
+                            <div class="case__technologies">
+                                <span class="tech">React</span>
+                                <span class="tech">TypeScript</span>
+                                <span class="tech">Figma Design System</span>
+                                <span class="tech">Accessibility Testing</span>
+                            </div>
+                        </div>
+                        <div class="case__visual">
+                            <svg viewBox="0 0 400 300" class="case__svg">
+                                <!-- Banking interface mockup -->
+                                <rect x="20" y="20" width="360" height="260" rx="0" fill="#F6F6F6" stroke="#E0E0E0" stroke-width="1"/>
+                                <!-- Header -->
+                                <rect x="32" y="32" width="336" height="32" rx="0" fill="#000000"/>
+                                <!-- Navigation -->
+                                <rect x="32" y="80" width="80" height="16" rx="0" fill="#E0E0E0"/>
+                                <rect x="128" y="80" width="64" height="16" rx="0" fill="#E0E0E0"/>
+                                <rect x="208" y="80" width="96" height="16" rx="0" fill="#E0E0E0"/>
+                                <!-- Data grid -->
+                                <rect x="32" y="112" width="336" height="144" rx="0" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+                                <!-- Grid lines -->
+                                <line x1="32" y1="128" x2="368" y2="128" stroke="#E0E0E0" stroke-width="0.5"/>
+                                <line x1="32" y1="144" x2="368" y2="144" stroke="#E0E0E0" stroke-width="0.5"/>
+                                <line x1="32" y1="160" x2="368" y2="160" stroke="#E0E0E0" stroke-width="0.5"/>
+                                <!-- Data visualization -->
+                                <rect x="288" y="128" width="64" height="112" rx="0" fill="#000000"/>
+                            </svg>
+                        </div>
+                    </article>
+                    
+                    <article class="case">
+                        <div class="case__info">
+                            <div class="case__meta">
+                                <span class="case__year">2023</span>
+                                <span class="case__type">Brand System</span>
+                            </div>
+                            <h3 class="case__title">Architectural Firm Identity</h3>
+                            <p class="case__description">
+                                Comprehensive brand architecture for international architecture practice. Systematic logo construction, modular grid applications, and cross-platform consistency guidelines following Dieter Rams' principles of honest, long-lasting design.
+                            </p>
+                            <div class="case__details">
+                                <div class="case__challenge">
+                                    <h4 class="case__detail-title">Challenge</h4>
+                                    <p>Create cohesive brand identity spanning 12 countries while respecting local cultural contexts and maintaining architectural precision.</p>
+                                </div>
+                                <div class="case__solution">
+                                    <h4 class="case__detail-title">Solution</h4>
+                                    <p>Developed modular identity system with mathematical logo construction and systematic color applications adaptable to regional requirements.</p>
+                                </div>
+                                <div class="case__results">
+                                    <h4 class="case__detail-title">Results</h4>
+                                    <p>Unified global presence, 60% improvement in brand recognition, and streamlined internal design processes across all offices.</p>
+                                </div>
+                            </div>
+                            <div class="case__technologies">
+                                <span class="tech">Adobe Creative Suite</span>
+                                <span class="tech">Brand Guidelines</span>
+                                <span class="tech">Print Production</span>
+                                <span class="tech">Digital Applications</span>
+                            </div>
+                        </div>
+                        <div class="case__visual">
+                            <svg viewBox="0 0 400 300" class="case__svg">
+                                <!-- Architecture brand mockup -->
+                                <rect x="20" y="20" width="360" height="260" rx="0" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+                                <!-- Logo construction -->
+                                <rect x="80" y="80" width="240" height="80" rx="0" fill="#000000"/>
+                                <rect x="96" y="96" width="48" height="48" rx="0" fill="#FFFFFF"/>
+                                <rect x="160" y="96" width="48" height="48" rx="0" fill="#FFFFFF"/>
+                                <rect x="224" y="96" width="48" height="48" rx="0" fill="#FFFFFF"/>
+                                <rect x="288" y="96" width="16" height="48" rx="0" fill="#FFFFFF"/>
+                                <!-- Typography -->
+                                <rect x="80" y="180" width="160" height="16" rx="0" fill="#E0E0E0"/>
+                                <rect x="80" y="204" width="120" height="12" rx="0" fill="#E0E0E0"/>
+                                <!-- Grid system -->
+                                <g opacity="0.3">
+                                    <line x1="80" y1="20" x2="80" y2="280" stroke="#E0E0E0" stroke-width="0.5"/>
+                                    <line x1="160" y1="20" x2="160" y2="280" stroke="#E0E0E0" stroke-width="0.5"/>
+                                    <line x1="240" y1="20" x2="240" y2="280" stroke="#E0E0E0" stroke-width="0.5"/>
+                                    <line x1="320" y1="20" x2="320" y2="280" stroke="#E0E0E0" stroke-width="0.5"/>
+                                </g>
+                            </svg>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <header class="section__header">
+                    <h2 id="contact-title" class="section__title">Project Collaboration</h2>
+                    <p class="section__subtitle">
+                        We approach each project through systematic analysis, beginning with comprehensive discovery and ending with measurable results. Our process ensures clarity at every stage.
+                    </p>
+                </header>
+                
+                <div class="grid grid--2-col grid--gap-large">
+                    <div class="contact__info">
+                        <h3 class="contact__subtitle">Project Inquiry Process</h3>
+                        <p class="contact__text">
+                            Our collaboration begins with understanding your communication challenges and objectives. We believe in transparent processes and systematic approaches to creative problem-solving.
+                        </p>
+                        
+                        <div class="contact__process">
+                            <div class="process__step">
+                                <span class="process__number">01</span>
+                                <div class="process__content">
+                                    <h4 class="process__title">Initial Consultation</h4>
+                                    <p class="process__description">45-minute discovery call to understand project scope, objectives, and constraints.</p>
+                                </div>
+                            </div>
+                            <div class="process__step">
+                                <span class="process__number">02</span>
+                                <div class="process__content">
+                                    <h4 class="process__title">Proposal Development</h4>
+                                    <p class="process__description">Detailed project proposal with timeline, methodology, and investment structure.</p>
+                                </div>
+                            </div>
+                            <div class="process__step">
+                                <span class="process__number">03</span>
+                                <div class="process__content">
+                                    <h4 class="process__title">Systematic Execution</h4>
+                                    <p class="process__description">Collaborative development with regular check-ins and iterative refinement.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__methods">
+                            <div class="contact__method">
+                                <div class="contact__icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                        <polyline points="22,6 12,13 2,6"/>
+                                    </svg>
+                                </div>
+                                <div class="contact__details">
+                                    <strong>Project Inquiries</strong>
+                                    <a href="mailto:projects@swissmodernism.com">projects@swissmodernism.com</a>
+                                    <span class="contact__note">Include project brief and timeline</span>
+                                </div>
+                            </div>
+                            
+                            <div class="contact__method">
+                                <div class="contact__icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                    </svg>
+                                </div>
+                                <div class="contact__details">
+                                    <strong>Direct Line</strong>
+                                    <a href="tel:+41612345678">+41 61 234 56 78</a>
+                                    <span class="contact__note">Basel studio, CET timezone</span>
+                                </div>
+                            </div>
+                            
+                            <div class="contact__method">
+                                <div class="contact__icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                        <circle cx="12" cy="10" r="3"/>
+                                    </svg>
+                                </div>
+                                <div class="contact__details">
+                                    <strong>Studio Location</strong>
+                                    <span>Kunstgewerbeschule District<br>Basel 4001, Switzerland</span>
+                                    <span class="contact__note">By appointment only</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__availability">
+                            <h4 class="availability__title">Project Capacity</h4>
+                            <p class="availability__text">Currently accepting new projects for Q2 2025. Typical project duration: 8-16 weeks depending on scope and complexity.</p>
+                            <div class="availability__types">
+                                <div class="project-type">
+                                    <strong>Digital Platforms</strong>
+                                    <span>Web applications, design systems, interface architecture</span>
+                                </div>
+                                <div class="project-type">
+                                    <strong>Brand Systems</strong>
+                                    <span>Identity design, guidelines, systematic applications</span>
+                                </div>
+                                <div class="project-type">
+                                    <strong>Consultation</strong>
+                                    <span>Design audits, team training, methodology workshops</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact__form" aria-labelledby="contact-form-title">
+                        <h3 id="contact-form-title" class="sr-only">Contact Form</h3>
+                        
+                        <div class="form__group">
+                            <label for="name" class="form__label">Full Name</label>
+                            <input type="text" id="name" name="name" class="form__input" required aria-describedby="name-error">
+                            <span id="name-error" class="form__error" role="alert"></span>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="email" class="form__label">Email Address</label>
+                            <input type="email" id="email" name="email" class="form__input" required aria-describedby="email-error">
+                            <span id="email-error" class="form__error" role="alert"></span>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="company" class="form__label">Company (Optional)</label>
+                            <input type="text" id="company" name="company" class="form__input">
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="message" class="form__label">Message</label>
+                            <textarea id="message" name="message" class="form__textarea" rows="5" required aria-describedby="message-error"></textarea>
+                            <span id="message-error" class="form__error" role="alert"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn--primary btn--full-width">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="4" y="4" width="16" height="16" rx="0"/>
+                            <rect x="8" y="8" width="8" height="8" rx="0"/>
+                        </svg>
+                        <span>Swiss Modernism</span>
+                    </div>
+                    <p class="footer__description">
+                        Systematic design solutions based on Swiss principles. Mathematical precision meets functional clarity.
+                    </p>
+                </div>
+                
+                <nav class="footer__nav" aria-label="Footer navigation">
+                    <h3 class="footer__nav-title">Quick Links</h3>
+                    <ul class="footer__nav-list">
+                        <li><a href="#home" class="footer__nav-link">Home</a></li>
+                        <li><a href="#services" class="footer__nav-link">Services</a></li>
+                        <li><a href="#about" class="footer__nav-link">About</a></li>
+                        <li><a href="#contact" class="footer__nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="footer__contact">
+                    <h3 class="footer__contact-title">Contact Info</h3>
+                    <address class="footer__address">
+                        <p>Design District<br>Basel, Switzerland</p>
+                        <p><a href="mailto:info@swissmodernism.com">info@swissmodernism.com</a></p>
+                        <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                    </address>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">
+                    &copy; 2024 Swiss Modernism. All rights reserved.
+                </p>
+                <div class="footer__legal">
+                    <a href="#" class="footer__legal-link">Privacy Policy</a>
+                    <a href="#" class="footer__legal-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

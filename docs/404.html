@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Page not found - Swiss Modernism">
+    <title>404 - Page Not Found | Swiss Modernism</title>
+    
+    <!-- Helvetica font loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --color-background: #ffffff;
+            --color-text: #1a1a1a;
+            --color-border: #e5e5e5;
+            --space-unit: 8px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: var(--color-background);
+            color: var(--color-text);
+            line-height: 1.5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: calc(var(--space-unit) * 3);
+        }
+        
+        .container {
+            max-width: 600px;
+            text-align: center;
+        }
+        
+        .error-code {
+            font-size: 96px;
+            font-weight: 300;
+            letter-spacing: -2px;
+            margin-bottom: calc(var(--space-unit) * 2);
+            color: var(--color-text);
+        }
+        
+        .error-title {
+            font-size: 32px;
+            font-weight: 400;
+            margin-bottom: calc(var(--space-unit) * 2);
+            letter-spacing: -0.5px;
+        }
+        
+        .error-message {
+            font-size: 16px;
+            font-weight: 300;
+            margin-bottom: calc(var(--space-unit) * 4);
+            color: #666666;
+            line-height: 1.6;
+        }
+        
+        .home-link {
+            display: inline-block;
+            padding: calc(var(--space-unit) * 2) calc(var(--space-unit) * 4);
+            background-color: var(--color-text);
+            color: var(--color-background);
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 400;
+            transition: opacity 0.2s ease;
+            border: 1px solid var(--color-text);
+        }
+        
+        .home-link:hover,
+        .home-link:focus {
+            opacity: 0.8;
+        }
+        
+        .geometric-shape {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto calc(var(--space-unit) * 4);
+            border: 1px solid var(--color-border);
+            position: relative;
+        }
+        
+        .geometric-shape::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60px;
+            height: 60px;
+            border: 1px solid var(--color-text);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="geometric-shape"></div>
+        <h1 class="error-code">404</h1>
+        <h2 class="error-title">Page Not Found</h2>
+        <p class="error-message">
+            The page you are looking for does not exist or has been moved.
+            Please check the URL or return to the homepage.
+        </p>
+        <a href="/" class="home-link">Return Home</a>
+    </div>
+</body>
+</html>
